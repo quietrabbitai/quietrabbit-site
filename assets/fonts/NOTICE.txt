@@ -1,0 +1,7 @@
+Self-hosted web fonts -- third-party, licensed under the SIL Open Font License
+1.1. Redistributed unmodified; the license texts are OFL-dm-sans.txt and
+OFL-dm-serif-display.txt.
+
+Source: the Fontsource npm packages @fontsource/dm-sans 5.3.0 and
+@fontsource/dm-serif-display 5.3.0 (woff2 builds of the Google Fonts releases).
+Upstream: https://github.com/googlefonts/dm-fonts
